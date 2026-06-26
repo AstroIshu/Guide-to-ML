@@ -1,4 +1,4 @@
-# Guide-to-ML
+# Guide to Machine Learning Algorithms
 
 This Jupyter Notebook aims to provide a comprehensive guide to various machine learning algorithms, covering their theoretical foundations, mathematical explanations, real-world applications, and practical implementations from scratch. It is designed for 3rd-year undergraduate CSE students specializing in AI-ML who aspire to become skilled Machine Learning Engineers.
 
