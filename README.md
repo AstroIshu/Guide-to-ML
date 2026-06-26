@@ -1,4 +1,4 @@
-# Machine Learning Algorithms Notebook
+# Guide-to-ML
 
 This Jupyter Notebook aims to provide a comprehensive guide to various machine learning algorithms, covering their theoretical foundations, mathematical explanations, real-world applications, and practical implementations from scratch. It is designed for 3rd-year undergraduate CSE students specializing in AI-ML who aspire to become skilled Machine Learning Engineers.
 
@@ -68,7 +68,9 @@ The notebook is organized into sections based on the type of machine learning al
 
 This notebook is designed to be interactive. You are encouraged to run the code cells, experiment with the parameters, and explore the concepts in depth. Each section builds upon the previous one, providing a structured learning path.
 
-## Contributing
+## Note for Reader
 
-Feedback and contributions are welcome! If you find any issues or have suggestions for improvement, please feel free to open an issue or submit a pull request.
+I would suggest that this notebook is used alongside any LLM support for two purposes:
+- Any error in the notebook can be resolved using LLMs, helping with keeping the notebook updated and working.
+- Terminologies, equations or code that can't be understood can be learnt using LLM. It is adviced to use LLM in a healthy and ethical manner
 
